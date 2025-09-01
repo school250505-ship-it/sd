@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>수박 게임</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="header">
+    <img src="fruit_2_2.png" alt="게임 로고" class="logo">
+    <h1>수박 게임</h1>
+  </header>
+
+  <main class="container">
+    <!-- 왼쪽 패널 -->
+    <aside class="left-panel">
+      <section class="level-ring">
+        <h2>레벨 링</h2>
+      </section>
+      <button class="rule-btn">규칙 설명</button>
+    </aside>
+
+    <!-- 게임 구역 -->
+    <section class="game-area">
+      <canvas id="gameCanvas" width="500" height="600"></canvas>
+      <div class="outline"></div>
+    </section>
+
+    <!-- 오른쪽 패널 -->
+    <aside class="right-panel">
+      <h2>캐릭터 소개</h2>
+      <ul class="fruit-list">
+        <li><img src="fruit_0_0.png" width="30"> 체리</li>
+        <li><img src="fruit_0_1.png" width="30"> 딸기</li>
+        <li><img src="fruit_0_2.png" width="30"> 레몬</li>
+        <li><img src="fruit_1_0.png" width="30"> 사과</li>
+        <li><img src="fruit_1_1.png" width="30"> 청사과</li>
+        <li><img src="fruit_1_2.png" width="30"> 오렌지</li>
+        <li><img src="fruit_2_0.png" width="30"> 배</li>
+        <li><img src="fruit_2_1.png" width="30"> 복숭아</li>
+        <li><img src="fruit_2_2.png" width="30"> 수박</li>
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>
